@@ -48,9 +48,9 @@ allowed-tools: Read, Write
 
    以下のテンプレートを読み込み、プレースホルダーを具体的な内容に置き換えてファイルを作成:
 
-   - `.claude/skills/steering/templates/requirements.md` → `.steering/[日付]-[機能名]/requirements.md`
-   - `.claude/skills/steering/templates/design.md` → `.steering/[日付]-[機能名]/design.md`
-   - `.claude/skills/steering/templates/tasklist.md` → `.steering/[日付]-[機能名]/tasklist.md`
+   - `.kiro/skills/steering/templates/requirements.md` → `.steering/[日付]-[機能名]/requirements.md`
+   - `.kiro/skills/steering/templates/design.md` → `.steering/[日付]-[機能名]/design.md`
+   - `.kiro/skills/steering/templates/tasklist.md` → `.steering/[日付]-[機能名]/tasklist.md`
 
 4. **tasklist.mdの詳細化**
 

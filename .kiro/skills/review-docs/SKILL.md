@@ -1,4 +1,5 @@
 ---
+name: review-docs
 description: ドキュメントの詳細レビューをサブエージェントで実行
 ---
 
@@ -8,10 +9,7 @@ description: ドキュメントの詳細レビューをサブエージェント�
 
 ## 実行方法
 
-```bash
-claude
-> /review-docs docs/product-requirements.md
-```
+`/review-docs docs/product-requirements.md` で起動します。
 
 ## 手順
 
@@ -23,10 +21,8 @@ claude
 
 doc-reviewerサブエージェントを起動してレビューを実行します:
 
-Task toolを使用してdoc-reviewerサブエージェントを起動してください:
-- subagent_type: "doc-reviewer"
-- description: "Document detailed review"
-- prompt: "[ドキュメントパス]を詳細にレビューしてください。\n\n以下の観点で評価してください:\n1. 完全性: 必要な項目が全て含まれているか\n2. 具体性: 曖昧な表現がないか\n3. 一貫性: 他のドキュメントと整合しているか\n4. 測定可能性: 成功指標が測定可能か(PRDの場合)\n\nレビューレポートを作成してください。"
+`doc-reviewer`サブエージェントを起動してください。サブエージェントへの指示:
+- "[ドキュメントパス]を詳細にレビューしてください。\n\n以下の観点で評価してください:\n1. 完全性: 必要な項目が全て含まれているか\n2. 具体性: 曖昧な表現がないか\n3. 一貫性: 他のドキュメントと整合しているか\n4. 測定可能性: 成功指標が測定可能か(PRDの場合)\n\nレビューレポートを作成してください。"
 
 ### ステップ3: レビュー結果の要約
 
