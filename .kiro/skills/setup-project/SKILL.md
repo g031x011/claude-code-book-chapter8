@@ -1,4 +1,5 @@
 ---
+name: setup-project
 description: 初回セットアップ: 6つの永続ドキュメントを対話的に作成する
 ---
 
@@ -8,10 +9,7 @@ description: 初回セットアップ: 6つの永続ドキュメントを対話�
 
 ## 実行方法
 
-```bash
-claude
-> /setup-project
-```
+`/setup-project` で起動します。
 
 ## 実行前の確認
 

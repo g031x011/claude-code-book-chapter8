@@ -30,3 +30,14 @@ Visual Studio Codeで「Reopen in Container」を選択すると、自動的に�
 - Claude Codeの最新版インストール
 
 ※ Dev Containerを利用する際は、事前にDockerのインストールが必要です。
+
+### 2'. Kiro Cloudで開く(Dev Containerの代替)
+
+Claude Codeの代わりにKiroを使う場合は、Dev Containerなしで開発できます。
+
+1. [Kiro Web](https://app.kiro.dev) で新規セッションを開始し、このリポジトリを選択する。
+2. `/setup-project` や `/add-feature [機能]` を実行する。
+
+`AGENTS.md`(プロジェクトメモリ)と `.kiro/`(スキル・サブエージェント)は、リポジトリ選択だけで読み込まれます。
+`.claude/` 配下の書籍オリジナルの構成は、Kiro向けに `.kiro/` へ移しています。
+
